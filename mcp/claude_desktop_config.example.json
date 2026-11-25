@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "patentref": {
+      "command": "patentref-mcp",
+      "env": {
+        "PATENTREF_API_KEY": "YOUR_PATENTREF_KEY"
+      }
+    }
+  }
+}
