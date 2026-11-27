@@ -11,7 +11,7 @@ Plus claim trees for US grants since 1976, and an MCP package for agents.
 
 To move a script or client from the PatentsView API to PatentRef, change the base URL from `https://search.patentsview.org` to `https://patentref.io` and add a PatentRef key in the `X-Api-Key` header. A PatentsView key does not work here. A Free key is at https://patentref.io/api/v1/meta/signup/ (email sign-up, 1,000 requests a month, 45 a minute, no card). Paths, the q, f, s and o parameters, the response shape and the error forms stay the same. Details: https://patentref.io/docs/migration.html
 
-## What is in this draft
+## What is in this repo
 
 - `python/one_line_switch.py`: the docs quick-start patent lookup, then a claim-tree request
 - `r/one_line_switch.R`: the same two requests in R, using the httr package
@@ -81,7 +81,7 @@ Source (public, MIT): https://github.com/patentref/patentref-mcp
 Docs for agents: https://patentref.io/agents/
 A Claude Desktop example config is in `mcp/claude_desktop_config.example.json`.
 
-## Live facts used in this draft (checked Wed 2026-11-25, America/Phoenix)
+## Live facts used in this repo (checked Wed 2026-11-25, America/Phoenix)
 
 - API version 1.25.0 (OpenAPI info.version at https://patentref.io/openapi.json; also named in https://patentref.io/llms.txt and https://patentref.io/docs/)
 - Base URL `https://patentref.io/api/v1/`
